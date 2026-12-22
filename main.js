@@ -8,7 +8,7 @@ function createWindow() {
     minWidth: 850,
     minHeight: 600,
     title: 'Salama IPTV Pro',
-    backgroundColor: '#120c2c',
+    backgroundColor: '#dff4ff',
     autoHideMenuBar: true,
     webPreferences: {
       contextIsolation: true,

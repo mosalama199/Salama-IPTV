@@ -25,7 +25,8 @@
     "files": [
       "index.html",
       "main.js",
-      "package.json"
+      "package.json",
+      "logo.png"
     ],
     "asar": true,
     "win": {
